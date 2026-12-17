@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CARLOS FINANCE — Controle Financeiro</title>
+<title>JUCA FINANCE — Controle Financeiro Inteligente</title>
 <style>
 :root{--bg:#050711;--panel:#0b1020;--panel2:#10182c;--line:#263754;--txt:#f1f7ff;--muted:#8da0bb;--cyan:#00e5ff;--blue:#2878ff;--green:#00f5a0;--red:#ff4d6d;--yellow:#ffe45b;--purple:#a855f7;--pink:#ff4fd8}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0,#063447 0,transparent 27%),radial-gradient(circle at 90% 10%,#311049 0,transparent 25%),var(--bg);color:var(--txt);font:14px Inter,Segoe UI,Arial,sans-serif}.app{min-height:100vh;display:flex}.side{width:245px;position:fixed;inset:0 auto 0 0;background:#050a16;border-right:1px solid #17465d;padding:18px 13px;z-index:10}.brand{font-size:24px;font-weight:950;padding:10px;border-bottom:1px solid var(--line);margin-bottom:16px}.brand span{color:var(--cyan)}.brand small{font-size:10px;color:#738aa8}.nav{display:grid;gap:7px}.nav button{border:1px solid transparent;background:#0a1425;color:#bdd0e7;padding:12px;border-radius:10px;text-align:left;font-weight:850;cursor:pointer}.nav button:hover,.nav button.active{background:#12375c;border-color:var(--cyan);color:#fff;box-shadow:0 0 18px #00e5ff28}.main{margin-left:245px;width:calc(100% - 245px);padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}.top h1{margin:0;font-size:30px}.top p{margin:5px 0;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #456786;background:#173a5f;color:#fff;border-radius:10px;padding:9px 13px;font-weight:900;cursor:pointer}.btn:hover{filter:brightness(1.18);box-shadow:0 0 17px #00e5ff30}.primary{background:linear-gradient(135deg,#00bad7,#2878ff);border-color:var(--cyan)}.yellow{background:linear-gradient(135deg,#ffe45b,#ff9e42);color:#07101a;border-color:#ffe45b}.danger{background:#9e2443;border-color:#ff7790}.ghost{background:#182b46}.view{display:none}.view.active{display:block}.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1.1fr .9fr}.card{background:linear-gradient(145deg,#0c1527f5,#08111ff5);border:1px solid #203957;border-radius:17px;padding:18px;box-shadow:0 15px 40px #0007}.card h2{margin:0;font-size:18px}.muted{color:var(--muted)}.metric{font-size:28px;font-weight:950;margin-top:6px}.positive{color:var(--green)}.negative{color:var(--red)}.neutral{color:var(--cyan)}.warning{color:var(--yellow)}.section{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.field{display:grid;gap:6px}.field label{font-size:12px;font-weight:850;color:#b7c9de}.field input,.field select,.field textarea{width:100%;background:#07101e;border:1px solid #2b4867;color:#fff;border-radius:9px;padding:10px;outline:0}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #00e5ff12}.form{display:grid;gap:12px}.fg2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse}.table th,.table td{padding:10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}.table th{font-size:11px;color:var(--muted);text-transform:uppercase}.table .btn{padding:6px 8px;font-size:11px;margin:2px}.pill{display:inline-block;padding:4px 8px;border-radius:99px;font-size:11px;font-weight:900}.ok{background:#00f5a01c;color:var(--green)}.bad{background:#ff4d6d1c;color:#ff8097}.warn{background:#ffe45b1c;color:var(--yellow)}.chart{height:270px;position:relative;border-left:1px solid #29415d;border-bottom:1px solid #29415d;padding:8px;overflow:hidden;background:linear-gradient(180deg,#0b162733,#07101a22)}.chart svg{width:100%;height:100%;overflow:visible}.line{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}.gridline{stroke:#29415d;stroke-width:1;opacity:.55}.dot{stroke:#07101e;stroke-width:2}.legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px;font-size:12px;font-weight:850}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #2d4664;border-radius:10px}.progress{height:9px;background:#101b2f;border:1px solid #213a58;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--purple))}.notice{padding:12px;background:#0c192b;border:1px solid #315173;border-radius:10px;color:#c3d4e8;font-size:12px}.hidden{display:none!important}.toast{position:fixed;right:20px;bottom:20px;background:#10213a;border:1px solid var(--cyan);padding:12px 16px;border-radius:10px;opacity:0;transform:translateY(10px);transition:.2s;z-index:99}.toast.show{opacity:1;transform:none}.credit-card{border:1px solid #294968;border-radius:15px;padding:16px;background:linear-gradient(135deg,#101d34,#0b1324);position:relative;overflow:hidden}.credit-card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-35px;top:-35px;background:#00e5ff18;box-shadow:0 0 35px #00e5ff22}.credit-number{letter-spacing:3px;font-size:18px;margin:22px 0}.small{font-size:11px;color:var(--muted)}.kpi-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #20324c}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.filters select,.filters input{background:#07101e;color:#fff;border:1px solid #2b4867;border-radius:9px;padding:8px}
@@ -49,16 +49,20 @@
 <body>
 <div class="app">
 <aside class="side">
-<div class="brand">CARLOS <span>FINANCE</span><br><small>CONTROLE FINANCEIRO</small></div>
+<div class="brand">JUCA <span>FINANCE</span><br><small>SMART MONEY SYSTEM</small></div>
 <nav class="nav">
-<button class="active" data-view="dashboard">📊 Dashboard</button>
+<button class="active" data-view="dashboard">🏠 Visão Geral</button>
 <button data-view="lancamentos">💸 Lançamentos</button>
-<button data-view="contas">🧾 Contas do Mês</button>
-<button data-view="fixas">🔒 Despesas Fixas</button>
+<button data-view="contas">🏦 Contas</button>
 <button data-view="cartoes">💳 Cartões</button>
-<button data-view="faturas">🧾 Faturas</button>
-<button data-view="categorias">🏷️ Categorias</button>
-<button data-view="relatorios">📈 Relatórios</button>
+<button data-view="orcamento">📊 Orçamento</button>
+<button data-view="metas">🎯 Metas</button>
+<button data-view="investimentos">📈 Investimentos</button>
+<button data-view="dividas">💸 Dívidas</button>
+<button data-view="planejamento">📅 Planejamento</button>
+<button data-view="relatorios">📑 Relatórios</button>
+<button data-view="juca-ai">🤖 Juca AI</button>
+<button data-view="alertas">🔔 Alertas</button>
 <button data-view="config">⚙ Configurações</button>
 </nav></aside>
 <main class="main">
@@ -162,6 +166,54 @@
 <div class="section"><h2>📋 Contas de <span id="billMonthLabel"></span></h2></div>
 <div id="billTable"></div>
 </div>
+</section>
+
+<section id="orcamento" class="view">
+<div class="grid g4">
+<div class="card"><span class="muted">Receitas do mês</span><div class="metric positive" id="budgetIncome">R$ 0,00</div></div>
+<div class="card"><span class="muted">Despesas</span><div class="metric negative" id="budgetExpense">R$ 0,00</div></div>
+<div class="card"><span class="muted">Orçamento variável</span><div class="metric warning" id="budgetLimit">R$ 0,00</div></div>
+<div class="card"><span class="muted">Disponível</span><div class="metric neutral" id="budgetAvailable">R$ 0,00</div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="section"><div><h2>📊 Orçamento por categoria</h2><span class="muted">Defina limites e acompanhe a execução.</span></div><button class="btn primary" id="addBudgetBtn">+ Adicionar orçamento</button></div><div id="budgetList"></div></div>
+</section>
+
+<section id="metas" class="view">
+<div class="card"><div class="section"><div><h2>🎯 Metas financeiras</h2><span class="muted">Acompanhe objetivos, prazo e valor mensal necessário.</span></div><button class="btn primary" id="addGoalBtn">+ Nova meta</button></div><div id="goalsList"></div></div>
+</section>
+
+<section id="investimentos" class="view">
+<div class="grid g4">
+<div class="card"><span class="muted">Patrimônio investido</span><div class="metric neutral" id="invTotal">R$ 0,00</div></div>
+<div class="card"><span class="muted">Aportes</span><div class="metric positive" id="invContrib">R$ 0,00</div></div>
+<div class="card"><span class="muted">Rendimentos</span><div class="metric positive" id="invGain">R$ 0,00</div></div>
+<div class="card"><span class="muted">Ativos</span><div class="metric warning" id="invCount">0</div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="section"><div><h2>📈 Carteira</h2><span class="muted">Renda fixa, ações, FIIs, ETFs e outros.</span></div><button class="btn primary" id="addInvBtn">+ Novo investimento</button></div><div id="investmentsList"></div></div>
+</section>
+
+<section id="dividas" class="view">
+<div class="grid g4">
+<div class="card"><span class="muted">Dívida total</span><div class="metric negative" id="debtTotal">R$ 0,00</div></div>
+<div class="card"><span class="muted">Já pago</span><div class="metric positive" id="debtPaid">R$ 0,00</div></div>
+<div class="card"><span class="muted">Restante</span><div class="metric warning" id="debtOpen">R$ 0,00</div></div>
+<div class="card"><span class="muted">Dívidas</span><div class="metric neutral" id="debtCount">0</div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="section"><div><h2>💸 Plano de quitação</h2><span class="muted">Controle empréstimos, financiamentos e dívidas pessoais.</span></div><button class="btn primary" id="addDebtBtn">+ Nova dívida</button></div><div id="debtsList"></div></div>
+</section>
+
+<section id="planejamento" class="view">
+<div class="card"><div class="section"><div><h2>📅 Planejamento financeiro</h2><span class="muted">Projete receitas, despesas e saldo futuro.</span></div><input id="planMonth" type="month"></div><div class="grid g3"><div class="card"><span class="muted">Saldo projetado</span><div class="metric neutral" id="planBalance">R$ 0,00</div></div><div class="card"><span class="muted">Receitas previstas</span><div class="metric positive" id="planIncome">R$ 0,00</div></div><div class="card"><span class="muted">Saídas previstas</span><div class="metric negative" id="planExpense">R$ 0,00</div></div></div><div id="planList" style="margin-top:16px"></div></div>
+</section>
+
+<section id="juca-ai" class="view">
+<div class="card"><div class="section"><div><h2>🤖 Juca AI</h2><span class="muted">Inteligência financeira baseada nos seus próprios dados.</span></div></div>
+<div id="aiInsights" class="grid g2"></div>
+<div class="field" style="margin-top:16px"><label>Pergunte ao Juca</label><div style="display:flex;gap:8px"><input id="aiQuestion" placeholder="Ex.: Onde estou gastando mais?"><button class="btn primary" id="aiAsk">Analisar</button></div></div><div id="aiAnswer" class="notice" style="margin-top:12px">Faça uma pergunta para receber uma análise dos seus dados.</div>
+</div></section>
+
+<section id="alertas" class="view">
+<div class="card"><div class="section"><div><h2>🔔 Central de alertas</h2><span class="muted">Vencimentos, orçamento, cartões e metas.</span></div></div><div id="alertsList"></div></div>
 </section>
 
 <section id="fixas" class="view"><div class="grid g2"><div class="card"><div class="section"><h2>Cadastrar despesa fixa</h2></div><form id="fixedForm" class="form"><div class="field"><label>Descrição</label><input id="fixedDesc" required></div><div class="fg2"><div class="field"><label>Categoria</label><select id="fixedCategory"></select></div><div class="field"><label>Valor mensal</label><input id="fixedAmount" type="number" min="0.01" step="0.01" required></div></div><div class="fg2"><div class="field"><label>Dia de vencimento</label><input id="fixedDue" type="number" min="1" max="31" value="10"></div><div class="field"><label>Ativa?</label><select id="fixedActive"><option value="yes">Sim</option><option value="no">Não</option></select></div></div><button class="btn yellow" type="submit">💾 Salvar despesa fixa</button></form></div><div class="card"><div class="section"><h2>Compromissos mensais</h2></div><div id="fixedList"></div></div></div></section>
@@ -442,7 +494,7 @@ function updateBackupUI(){
 
 const defaults=["Moradia","Alimentação","Transporte","Saúde","Educação","Lazer","Assinaturas","Salário","Investimentos","Outros"];
 let db=load(), editing=null;
-function empty(){return{transactions:[],fixed:[],bills:[],cards:[],deletedCardBills:[],deletedInstallmentBills:[],deletedBillSignatures:[],cardMonthManualValues:{},cardMonthAdjustments:{},cardAdjustments:[],categories:defaults.map((name,i)=>({id:"cat"+i,name,type:["Salário","Investimentos"].includes(name)?"income":"expense"})),goals:{saving:1000,variable:2000}}}
+function empty(){return{transactions:[],fixed:[],bills:[],cards:[],deletedCardBills:[],deletedInstallmentBills:[],deletedBillSignatures:[],cardMonthManualValues:{},cardMonthAdjustments:{},cardAdjustments:[],budgets:[],financialGoals:[],investments:[],debts:[],categories:defaults.map((name,i)=>({id:"cat"+i,name,type:["Salário","Investimentos"].includes(name)?"income":"expense"})),goals:{saving:1000,variable:2000}}}
 function load(){
   try{
     const d=JSON.parse(localStorage.getItem(KEY))||empty();
@@ -450,6 +502,10 @@ function load(){
     if(!Array.isArray(d.fixed)) d.fixed=[];
     if(!Array.isArray(d.bills)) d.bills=[];
     if(!Array.isArray(d.cards)) d.cards=[];
+    if(!Array.isArray(d.budgets)) d.budgets=[];
+    if(!Array.isArray(d.financialGoals)) d.financialGoals=[];
+    if(!Array.isArray(d.investments)) d.investments=[];
+    if(!Array.isArray(d.debts)) d.debts=[];
     if(!Array.isArray(d.deletedCardBills)) d.deletedCardBills=[];
     if(!Array.isArray(d.deletedInstallmentBills)) d.deletedInstallmentBills=[];
     if(!Array.isArray(d.deletedBillSignatures)) d.deletedBillSignatures=[];
@@ -527,10 +583,37 @@ function currentMonth(){return today.slice(0,7)}
 function cardName(id){return db.cards.find(c=>c.id===id)?.name||"—"}
 function catName(id){return db.categories.find(c=>c.id===id)?.name||"—"}
 function monthData(k){let t=db.transactions.filter(x=>monthKey(x.date)===k),inc=t.filter(x=>x.type==="income").reduce((a,x)=>a+x.amount,0),exp=t.filter(x=>x.type==="expense"&&x.payment!=="credit"&&Number(x.installments||1)<=1).reduce((a,x)=>a+x.amount,0),credit=t.filter(x=>x.type==="expense"&&x.payment==="credit").reduce((a,x)=>a+x.amount,0);return{t,inc,exp,credit,balance:inc-exp}}
-function show(id){document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));$(id).classList.add("active");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id));let m={dashboard:["Dashboard","Controle seu dinheiro com clareza."],lancamentos:["Lançamentos","Receitas, despesas e compras no cartão."],fixas:["Despesas Fixas","Controle seus compromissos mensais."],cartoes:["Cartões","Limites, fechamento e gastos."],contas:["Contas do Mês","Vencimentos e pagamentos das contas."],faturas:["Faturas","Acompanhe o que está comprometido no cartão."],categorias:["Categorias","Organize suas receitas e despesas."],relatorios:["Relatórios","Encontre padrões e oportunidades de economia."],config:["Configurações","Metas e backups."]}[id];$("title").textContent=m[0];$("subtitle").textContent=m[1]}
+function show(id){document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));$(id).classList.add("active");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id));let m={dashboard:["Dashboard","Controle seu dinheiro com clareza."],lancamentos:["Lançamentos","Receitas, despesas e compras no cartão."],fixas:["Despesas Fixas","Controle seus compromissos mensais."],cartoes:["Cartões","Limites, fechamento e gastos."],contas:["Contas do Mês","Vencimentos e pagamentos das contas."],faturas:["Faturas","Acompanhe o que está comprometido no cartão."],categorias:["Categorias","Organize suas receitas e despesas."],relatorios:["Relatórios","Análises, padrões e oportunidades de economia."],orcamento:["Orçamento","Planeje limites por categoria e acompanhe seus gastos."],metas:["Metas","Objetivos financeiros e progresso."],investimentos:["Investimentos","Patrimônio, aportes e rentabilidade."],dividas:["Dívidas","Controle e plano de quitação."],planejamento:["Planejamento","Projeção de caixa e compromissos futuros."],"juca-ai":["Juca AI","Inteligência financeira baseada nos seus dados."],alertas:["Alertas","Vencimentos, limites e eventos importantes."],config:["Configurações","Metas, backup e personalização."]}[id];$("title").textContent=m[0];$("subtitle").textContent=m[1]}
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
 ["txDate"].forEach(id=>$(id).value=today);
 
+function renderSmartModules(){
+  const mk=currentMonth(), md=monthData(mk);
+  const budgets=db.budgets||[], goals=db.financialGoals||[], inv=db.investments||[], debts=db.debts||[];
+  if($("budgetIncome"))$("budgetIncome").textContent=money(md.inc);
+  if($("budgetExpense"))$("budgetExpense").textContent=money(md.exp+md.credit);
+  const bl=budgets.reduce((a,b)=>a+Number(b.limit||0),0);
+  if($("budgetLimit"))$("budgetLimit").textContent=money(bl);
+  if($("budgetAvailable"))$("budgetAvailable").textContent=money(bl-(md.exp+md.credit));
+  if($("budgetList"))$("budgetList").innerHTML=budgets.length?budgets.map(b=>{const spent=(db.transactions||[]).filter(t=>t.type==="expense"&&t.category===b.category&&monthKey(t.date)===mk).reduce((a,t)=>a+Number(t.amount||0),0);const pct=b.limit?Math.min(100,spent/b.limit*100):0;return '<div class="kpi-row"><span><strong>'+esc(catName(b.category))+'</strong><br><small class="muted">'+money(spent)+' de '+money(b.limit)+'</small></span><span style="min-width:160px"><div class="progress"><i style="width:'+pct+'%"></i></div></span></div>'}).join(""):'<div class="empty">Nenhum orçamento cadastrado. Use “Adicionar orçamento”.</div>';
+  if($("goalsList"))$("goalsList").innerHTML=goals.length?goals.map(g=>{const pct=g.target?Math.min(100,Number(g.current||0)/g.target*100):0;const remaining=Math.max(0,g.target-(g.current||0));return '<div class="card" style="margin-bottom:12px"><div class="section"><div><strong>'+esc(g.name)+'</strong><div class="muted">'+money(g.current||0)+' de '+money(g.target||0)+'</div></div><strong>'+pct.toFixed(0)+'%</strong></div><div class="progress"><i style="width:'+pct+'%"></i></div><div class="small" style="margin-top:8px">Restante: '+money(remaining)+(g.monthly?' · Guardar/mês: '+money(g.monthly):"")+'</div></div>'}).join(""):'<div class="empty">Crie sua primeira meta financeira.</div>';
+  const totalInv=inv.reduce((a,x)=>a+Number(x.value||0),0), contrib=inv.reduce((a,x)=>a+Number(x.contributed||0),0), gain=totalInv-contrib;
+  if($("invTotal"))$("invTotal").textContent=money(totalInv); if($("invContrib"))$("invContrib").textContent=money(contrib); if($("invGain"))$("invGain").textContent=money(gain); if($("invCount"))$("invCount").textContent=inv.length;
+  if($("investmentsList"))$("investmentsList").innerHTML=inv.length?inv.map(x=>'<div class="kpi-row"><span><strong>'+esc(x.name)+'</strong><br><small class="muted">'+esc(x.type||"Outro")+'</small></span><strong>'+money(x.value)+'</strong></div>').join(""):'<div class="empty">Nenhum investimento cadastrado.</div>';
+  const debtTotal=debts.reduce((a,x)=>a+Number(x.total||0),0), debtPaid=debts.reduce((a,x)=>a+Number(x.paid||0),0);
+  if($("debtTotal"))$("debtTotal").textContent=money(debtTotal); if($("debtPaid"))$("debtPaid").textContent=money(debtPaid); if($("debtOpen"))$("debtOpen").textContent=money(Math.max(0,debtTotal-debtPaid)); if($("debtCount"))$("debtCount").textContent=debts.length;
+  if($("debtsList"))$("debtsList").innerHTML=debts.length?debts.map(x=>'<div class="kpi-row"><span><strong>'+esc(x.name)+'</strong><br><small class="muted">'+esc(x.type||"Dívida")+'</small></span><strong>'+money(Math.max(0,(x.total||0)-(x.paid||0)))+'</strong></div>').join(""):'<div class="empty">Nenhuma dívida cadastrada.</div>';
+  const plan=monthData($("planMonth")?.value||mk); if($("planIncome"))$("planIncome").textContent=money(plan.inc); if($("planExpense"))$("planExpense").textContent=money(plan.exp+plan.credit); if($("planBalance"))$("planBalance").textContent=money(plan.balance-(plan.credit||0));
+  if($("planList"))$("planList").innerHTML='<div class="notice">Projeção baseada nos lançamentos registrados e nas contas recorrentes. Adicione compromissos futuros para aumentar a precisão.</div>';
+  const alerts=[]; const openBills=(db.bills||[]).filter(b=>b.paid!==true); if(openBills.length)alerts.push('🔔 '+openBills.length+' conta(s) em aberto.'); if(bl>0&&(md.exp+md.credit)>bl)alerts.push('🔴 Seu orçamento variável foi ultrapassado neste mês.'); else if(bl>0&&(md.exp+md.credit)>bl*.8)alerts.push('🟡 Você já utilizou mais de 80% do orçamento.'); if(debts.length)alerts.push('💸 Você possui '+debts.length+' dívida(s) cadastrada(s).'); if(goals.length)alerts.push('🎯 Você possui '+goals.length+' meta(s) ativa(s).'); if($("alertsList"))$("alertsList").innerHTML=alerts.length?alerts.map(a=>'<div class="notice" style="margin-bottom:8px">'+a+'</div>').join(""):'<div class="empty">Tudo tranquilo por enquanto.</div>';
+  if($("aiInsights"))$("aiInsights").innerHTML='<div class="notice">💡 Receitas do mês: <strong>'+money(md.inc)+'</strong></div><div class="notice">📊 Despesas do mês: <strong>'+money(md.exp+md.credit)+'</strong></div><div class="notice">🎯 Metas ativas: <strong>'+goals.length+'</strong></div><div class="notice">📈 Patrimônio investido: <strong>'+money(totalInv)+'</strong></div>';
+}
+function promptAddModule(type){
+  if(type==="budget"){const name=prompt("Categoria para o orçamento:");if(!name)return;const cat=db.categories.find(c=>c.name.toLocaleLowerCase("pt-BR")===name.toLocaleLowerCase("pt-BR")&&c.type==="expense");if(!cat)return toast("Categoria não encontrada.");const limit=Number(prompt("Limite mensal (R$):"));if(!(limit>0))return;db.budgets.push({id:uid(),category:cat.id,limit});persist("Orçamento criado.");}
+  if(type==="goal"){const name=prompt("Nome da meta:");if(!name)return;const target=Number(prompt("Valor da meta (R$):"));if(!(target>0))return;const current=Number(prompt("Quanto já possui? (R$):")||0);db.financialGoals.push({id:uid(),name,target,current,monthly:0});persist("Meta criada.");}
+  if(type==="investment"){const name=prompt("Nome do investimento:");if(!name)return;const typeName=prompt("Tipo (CDB, Ação, FII, Tesouro etc.):")||"Outro";const value=Number(prompt("Valor atual (R$):"));if(!(value>=0))return;const contributed=Number(prompt("Total aportado (R$):")||value);db.investments.push({id:uid(),name,type:typeName,value,contributed});persist("Investimento adicionado.");}
+  if(type==="debt"){const name=prompt("Nome da dívida:");if(!name)return;const total=Number(prompt("Valor total (R$):"));if(!(total>0))return;const paid=Number(prompt("Quanto já foi pago? (R$):")||0);db.debts.push({id:uid(),name,type:"Dívida",total,paid});persist("Dívida cadastrada.");}
+}
 function renderCategories(){
   const el=$("catList");
   if(!el)return;
@@ -1986,8 +2069,24 @@ function render(){
 
   fillSelects();
   renderCategories();
-  renderDashboard();renderTx();renderFixed();renderCards();renderInvoices();renderBills();renderReports();$("goalSaving").value=db.goals.saving;$("goalVariable").value=db.goals.variable}
-$("reportMonth").onchange=()=>renderReports();
+  renderDashboard();renderTx();renderFixed();renderCards();renderInvoices();renderBills();renderReports();renderSmartModules();$("goalSaving").value=db.goals.saving;$("goalVariable").value=db.goals.variable}
+$("reportMonth").onchange=()=>renderReports();$("addBudgetBtn").onclick=()=>promptAddModule("budget");
+$("addGoalBtn").onclick=()=>promptAddModule("goal");
+$("addInvBtn").onclick=()=>promptAddModule("investment");
+$("addDebtBtn").onclick=()=>promptAddModule("debt");
+$("planMonth").value=currentMonth();
+$("planMonth").onchange=renderSmartModules;
+$("aiAsk").onclick=()=>{
+  const q=String($("aiQuestion").value||"").toLowerCase();
+  const mk=currentMonth(),md=monthData(mk);
+  let ans="Posso analisar suas receitas, despesas, orçamento, metas, dívidas e investimentos.";
+  if(q.includes("combust")||q.includes("gasto")){const rows=(db.transactions||[]).filter(t=>t.type==="expense"&&monthKey(t.date)===mk);const total=rows.reduce((a,t)=>a+Number(t.amount||0),0);ans="Neste mês você registrou "+money(total)+" em despesas. A análise detalhada por categoria está disponível no Dashboard e Relatórios."}
+  else if(q.includes("receita"))ans="Suas receitas neste mês somam "+money(md.inc)+".";
+  else if(q.includes("despesa"))ans="Suas despesas neste mês somam "+money(md.exp+md.credit)+".";
+  else if(q.includes("saldo"))ans="O saldo operacional deste mês é "+money(md.balance-(md.credit||0))+".";
+  $("aiAnswer").textContent=ans;
+};
+
 $("printReportBtn").onclick=()=>printFinancialReport();
 function delTx(id){
   const tx=(db.transactions||[]).find(x=>x.id===id);
