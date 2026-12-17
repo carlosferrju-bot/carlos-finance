@@ -45,7 +45,20 @@
 .backup-actions .btn{font-size:12px}
 .backup-toggle{display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:850}
 .backup-toggle input{width:18px;height:18px;accent-color:var(--green)}
-</style>
+/* JUCA FINANCE — PREMIUM UI V2 */
+:root{--bg:#070a0f;--panel:#0d1219;--panel2:#111821;--line:#202b38;--txt:#f5f7fa;--muted:#8794a5;--cyan:#42d9ff;--blue:#5b8cff;--green:#35e08b;--red:#ff5d73;--yellow:#ffd166;--purple:#9b8cff}
+html{background:var(--bg)}
+body{background:radial-gradient(900px 500px at 72% -10%,rgba(66,217,255,.07),transparent 60%),radial-gradient(700px 500px at 100% 35%,rgba(91,140,255,.045),transparent 65%),var(--bg);color:var(--txt);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.01em}
+.side{width:238px;padding:20px 14px;background:rgba(8,12,18,.94);border-right:1px solid #1c2734;box-shadow:18px 0 50px rgba(0,0,0,.18)}
+.brand{padding:12px 11px 18px;margin-bottom:18px;border-bottom:1px solid #1c2734;font-size:22px;letter-spacing:-.04em}.brand span{color:var(--cyan)}.brand small{display:inline-block;margin-top:8px;color:#68778a;font-size:9px;letter-spacing:1.7px}
+.nav{gap:5px}.nav button{min-height:42px;padding:10px 12px;border:1px solid transparent;border-radius:9px;background:transparent;color:#93a1b3;font-size:13px;font-weight:750;transition:.16s ease}.nav button:hover{background:#0f1721;color:#eaf2fb;border-color:#1d2a38;box-shadow:none;transform:translateX(1px)}.nav button.active{background:linear-gradient(90deg,rgba(66,217,255,.12),rgba(66,217,255,.035));border-color:rgba(66,217,255,.38);color:#f7fbff;box-shadow:inset 3px 0 0 var(--cyan)}
+.main{margin-left:238px;width:calc(100% - 238px);max-width:1700px;padding:26px 30px 44px}.top{min-height:58px;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid rgba(32,43,56,.7)}.top h1{font-size:28px;letter-spacing:-.035em}.top p{font-size:13px;color:#718095}.actions{gap:7px}
+.btn{border:1px solid #2a394a;background:#101822;color:#e9f0f7;border-radius:8px;padding:9px 12px;font-size:12px;font-weight:800;transition:.16s ease}.btn:hover{filter:none;box-shadow:0 7px 20px rgba(0,0,0,.22);border-color:#3b5168}.btn.primary{background:#102a34;border-color:#245f6e;color:#8feaff}.btn.yellow{background:#d7b74b;color:#10140e;border-color:#f0d267}.btn.danger{background:#35151e;border-color:#6e2a39;color:#ff8fa0}.btn.ghost{background:#0d141d}
+.card{background:linear-gradient(180deg,rgba(15,21,29,.98),rgba(11,16,23,.98));border:1px solid #1e2a37;border-radius:12px;padding:18px;box-shadow:0 12px 34px rgba(0,0,0,.16)}.card h2{font-size:16px;letter-spacing:-.02em}.metric{font-size:26px;letter-spacing:-.04em}.field input,.field select,.field textarea,.filters select,.filters input{background:#090e15;border:1px solid #253241;color:#f4f7fa;border-radius:8px}.field input:focus,.field select:focus,.field textarea:focus{border-color:#3b91aa;box-shadow:0 0 0 3px rgba(66,217,255,.07)}
+.dashboard-hero{min-height:178px;padding:24px 26px;background:linear-gradient(105deg,rgba(14,25,35,.98),rgba(11,17,25,.98));border-color:#243442}.dashboard-hero:after{border-color:rgba(66,217,255,.08)}.eyebrow{font-size:9px;letter-spacing:2.2px;color:#69dcf8}.dashboard-hero h2{font-size:30px;letter-spacing:-.045em}.dash-score{width:94px;height:94px;border:1px solid #315467;background:#091118;box-shadow:0 0 30px rgba(66,217,255,.07)}.dash-score span{font-size:25px;color:var(--green)}.dashboard-hero .muted{max-width:600px;line-height:1.6}.kpi-caption{color:#718095}.compact-kpi{min-height:102px}.quick-card{background:#0c131b}
+.quick-actions{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.quick-action{min-height:72px;padding:12px;border:1px solid #202d3a;background:#0b1118;border-radius:9px;color:#e8eff7;font-size:13px;transition:.16s ease}.quick-action:hover{transform:translateY(-1px);border-color:#31566a;box-shadow:0 8px 18px rgba(0,0,0,.2)}.quick-action span{margin-top:7px;color:#718095;font-size:10px;font-weight:700}
+.chart{height:250px;border:1px solid #1d2936;border-radius:9px;background:#090e14}.legend{font-size:11px;color:#9aa8b8}.table th{color:#6f7d8e}.table th,.table td{border-bottom-color:#1c2733}.empty{padding:24px;border-color:#273442;background:#0a1017}.progress{background:#0a1017;border-color:#1b2834}.progress i{background:linear-gradient(90deg,#3dd7ef,#5b8cff)}.notice{background:#0c141d;border-color:#263746}.credit-card{background:linear-gradient(135deg,#101a25,#0b121a);border-color:#263746}.edit-box{background:#0c131b;border-color:#31566a}.toast{background:#0d171f;border-color:#31566a}
+@media(max-width:1100px){.quick-actions{grid-template-columns:repeat(3,1fr)}}@media(max-width:950px){.side{width:205px}.main{margin-left:205px;width:calc(100% - 205px);padding:22px}}@media(max-width:650px){.side{width:100%;position:sticky;top:0;background:rgba(8,12,18,.97);backdrop-filter:blur(12px)}.main{margin:0;width:100%;padding:16px}.top{padding-bottom:14px}.dashboard-hero{min-height:145px;padding:18px}.dashboard-hero h2{font-size:23px}.quick-actions{grid-template-columns:repeat(2,1fr)}}</style>
 </head>
 <body>
 <div class="app">
@@ -69,7 +82,7 @@
 <main class="main">
 <header class="top"><div><h1 id="title">Dashboard</h1><p id="subtitle">Controle seu dinheiro com clareza.</p></div><div class="actions"><button class="btn yellow" id="saveBtn">💾 Salvar</button><button class="btn ghost" id="exportBtn">⬇ Backup</button><button class="btn ghost" id="importBtn">⬆ Restaurar</button><input id="fileInput" type="file" accept=".json" class="hidden"></div></header>
 
-<section id="dashboard" class="view">
+<section id="dashboard" class="view active">
 <div class="dashboard-hero card">
   <div>
     <div class="eyebrow">JUCA FINANCE · INTELLIGENCE</div>
@@ -80,7 +93,7 @@
 </div>
 <div class="card" style="margin:16px 0">
   <div class="section">
-    <div><h2>📅 Visão da competência</h2><span class="muted">Atualize o mês para consultar histórico ou projeções.</span></div>
+    <div><h2>Visão da competência</h2><span class="muted">Atualize o mês para consultar histórico ou projeções.</span></div>
     <div class="actions"><button class="btn ghost" id="dashPrevMonth">←</button><input id="dashMonth" type="month" style="min-width:150px"><button class="btn ghost" id="dashNextMonth">→</button><button class="btn ghost" id="dashToday">Mês atual</button></div>
   </div>
 </div>
@@ -97,7 +110,7 @@
 <div class="card compact-kpi"><span class="muted">Próximo vencimento</span><div class="metric" style="font-size:18px" id="dashNextDue">Nenhum</div></div>
 </div>
 <div class="card quick-card" style="margin-top:16px">
-  <div class="section"><div><h2>⚡ Ações rápidas</h2><span class="muted">Cadastre o que precisa sem navegar pelo menu.</span></div></div>
+  <div class="section"><div><h2>Ações rápidas</h2><span class="muted">Cadastre o que precisa sem navegar pelo menu.</span></div></div>
   <div class="quick-actions">
     <button class="quick-action" onclick="show('lancamentos');$('txType').value='expense';$('txType').dispatchEvent(new Event('change'));$('txDesc').focus()">− <span>Nova despesa</span></button>
     <button class="quick-action" onclick="show('lancamentos');$('txType').value='income';$('txType').dispatchEvent(new Event('change'));$('txDesc').focus()">+ <span>Nova receita</span></button>
@@ -108,14 +121,14 @@
   </div>
 </div>
 <div class="grid g2" style="margin-top:16px">
-<div class="card"><div class="section"><h2>📈 Fluxo financeiro</h2><span class="muted">últimos 6 meses</span></div><div class="legend"><span style="color:#00f5a0"><i style="background:#00f5a0"></i>Receitas</span><span style="color:#ff4d6d"><i style="background:#ff4d6d"></i>Despesas</span><span style="color:#2878ff"><i style="background:#2878ff"></i>Saldo</span></div><div id="cashChart" class="chart"></div></div>
-<div class="card"><div class="section"><h2>🥧 Despesas por categoria</h2><span class="muted">competência selecionada</span></div><div id="categoryChart" class="chart"></div></div>
+<div class="card"><div class="section"><h2>Fluxo financeiro</h2><span class="muted">últimos 6 meses</span></div><div class="legend"><span style="color:#00f5a0"><i style="background:#00f5a0"></i>Receitas</span><span style="color:#ff4d6d"><i style="background:#ff4d6d"></i>Despesas</span><span style="color:#2878ff"><i style="background:#2878ff"></i>Saldo</span></div><div id="cashChart" class="chart"></div></div>
+<div class="card"><div class="section"><h2>Despesas por categoria</h2><span class="muted">competência selecionada</span></div><div id="categoryChart" class="chart"></div></div>
 </div>
 <div class="grid g2" style="margin-top:16px">
-<div class="card"><div class="section"><h2>💳 Gastos por cartão</h2><span class="muted">faturas da competência</span></div><div id="cardChart" class="chart"></div></div>
-<div class="card"><div class="section"><h2>📊 Fixas x Variáveis</h2></div><div class="legend"><span style="color:#a855f7"><i style="background:#a855f7"></i>Fixas</span><span style="color:#ffe45b"><i style="background:#ffe45b"></i>Variáveis</span></div><div id="typeChart" class="chart"></div></div>
+<div class="card"><div class="section"><h2>Gastos por cartão</h2><span class="muted">faturas da competência</span></div><div id="cardChart" class="chart"></div></div>
+<div class="card"><div class="section"><h2>Fixas x Variáveis</h2></div><div class="legend"><span style="color:#a855f7"><i style="background:#a855f7"></i>Fixas</span><span style="color:#ffe45b"><i style="background:#ffe45b"></i>Variáveis</span></div><div id="typeChart" class="chart"></div></div>
 </div>
-<div class="card" style="margin-top:16px"><div class="section"><h2>🔔 Próximos compromissos</h2><span class="muted">contas ainda não pagas</span></div><div id="dashUpcoming"></div></div>
+<div class="card" style="margin-top:16px"><div class="section"><h2>Próximos compromissos</h2><span class="muted">contas ainda não pagas</span></div><div id="dashUpcoming"></div></div>
 </section>
 
 <section id="lancamentos" class="view">
@@ -2676,6 +2689,7 @@ function editFixed(id){
   setTimeout(()=>performAutomaticBackup(),1200);
 })();
 initDashboardMonthSelector();
+show("dashboard");
 render();
 </script>
 </body>
