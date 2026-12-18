@@ -58,62 +58,58 @@ body{background:radial-gradient(900px 500px at 72% -10%,rgba(66,217,255,.07),tra
 .dashboard-hero{min-height:178px;padding:24px 26px;background:linear-gradient(105deg,rgba(14,25,35,.98),rgba(11,17,25,.98));border-color:#243442}.dashboard-hero:after{border-color:rgba(66,217,255,.08)}.eyebrow{font-size:9px;letter-spacing:2.2px;color:#69dcf8}.dashboard-hero h2{font-size:30px;letter-spacing:-.045em}.dash-score{width:94px;height:94px;border:1px solid #315467;background:#091118;box-shadow:0 0 30px rgba(66,217,255,.07)}.dash-score span{font-size:25px;color:var(--green)}.dashboard-hero .muted{max-width:600px;line-height:1.6}.kpi-caption{color:#718095}.compact-kpi{min-height:102px}.quick-card{background:#0c131b}
 .quick-actions{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.quick-action{min-height:72px;padding:12px;border:1px solid #202d3a;background:#0b1118;border-radius:9px;color:#e8eff7;font-size:13px;transition:.16s ease}.quick-action:hover{transform:translateY(-1px);border-color:#31566a;box-shadow:0 8px 18px rgba(0,0,0,.2)}.quick-action span{margin-top:7px;color:#718095;font-size:10px;font-weight:700}
 .chart{height:250px;border:1px solid #1d2936;border-radius:9px;background:#090e14}.legend{font-size:11px;color:#9aa8b8}.table th{color:#6f7d8e}.table th,.table td{border-bottom-color:#1c2733}.empty{padding:24px;border-color:#273442;background:#0a1017}.progress{background:#0a1017;border-color:#1b2834}.progress i{background:linear-gradient(90deg,#3dd7ef,#5b8cff)}.notice{background:#0c141d;border-color:#263746}.credit-card{background:linear-gradient(135deg,#101a25,#0b121a);border-color:#263746}.edit-box{background:#0c131b;border-color:#31566a}.toast{background:#0d171f;border-color:#31566a}
-@media(max-width:1100px){.quick-actions{grid-template-columns:repeat(3,1fr)}}@media(max-width:950px){.side{width:205px}.main{margin-left:205px;width:calc(100% - 205px);padding:22px}}@media(max-width:650px){.side{width:100%;position:sticky;top:0;background:rgba(8,12,18,.97);backdrop-filter:blur(12px)}.main{margin:0;width:100%;padding:16px}.top{padding-bottom:14px}.dashboard-hero{min-height:145px;padding:18px}.dashboard-hero h2{font-size:23px}.quick-actions{grid-template-columns:repeat(2,1fr)}}/* JUCA FINANCE — VISUAL SYSTEM V3 */
+@media(max-width:1100px){.quick-actions{grid-template-columns:repeat(3,1fr)}}@media(max-width:950px){.side{width:205px}.main{margin-left:205px;width:calc(100% - 205px);padding:22px}}@media(max-width:650px){.side{width:100%;position:sticky;top:0;background:rgba(8,12,18,.97);backdrop-filter:blur(12px)}.main{margin:0;width:100%;padding:16px}.top{padding-bottom:14px}.dashboard-hero{min-height:145px;padding:18px}.dashboard-hero h2{font-size:23px}.quick-actions{grid-template-columns:repeat(2,1fr)}}/* JUCA FINANCE — VISUAL SYSTEM V4: PREMIUM FINTECH */
 :root{
- --bg:#07090d;--surface:#0c1016;--surface2:#10151c;--surface3:#151b23;
- --border:#202833;--border2:#2a3441;--text:#f2f5f8;--muted:#7f8b9b;
- --cyan:#35d7ff;--green:#38dc91;--red:#ff6078;--yellow:#f5ca67;--purple:#9b8cff;
+ --bg:#070a0d;--surface:#0d1217;--surface2:#11171d;--surface3:#171e25;
+ --line:#202932;--line2:#2a343e;--text:#f4f6f7;--muted:#84909c;
+ --accent:#b9f36b;--accent2:#8dd64a;--cyan:#63d8d0;--red:#ff6b7d;--yellow:#f3c969;
 }
-html,body{background:var(--bg)!important}
-body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)!important}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(53,215,255,.018) 1px,transparent 1px),linear-gradient(rgba(53,215,255,.012) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:0}
-.app{position:relative;z-index:1}
-.side{width:252px!important;padding:22px 15px!important;background:rgba(8,11,15,.97)!important;border-right:1px solid #1a222c!important;box-shadow:20px 0 60px rgba(0,0,0,.24)!important}
-.brand{font-size:23px!important;padding:7px 10px 20px!important;margin-bottom:17px!important;border-bottom:1px solid #1b232d!important}
-.brand span{color:var(--cyan)!important}.brand small{color:#657282!important;letter-spacing:2px!important;font-size:8px!important}
-.nav{display:flex!important;flex-direction:column!important;gap:17px!important}
-.nav-group{display:grid;gap:3px}
-.nav-group>small{padding:0 11px 7px;color:#566271;font-size:8px;letter-spacing:1.6px;font-weight:900}
-.nav button{position:relative!important;display:flex!important;align-items:center!important;gap:11px!important;width:100%!important;min-height:40px!important;padding:9px 11px!important;border:1px solid transparent!important;border-radius:8px!important;background:transparent!important;color:#8995a4!important;font-size:12px!important;font-weight:750!important;box-shadow:none!important;transform:none!important}
-.nav button i{font-style:normal;width:20px;height:20px;display:grid;place-items:center;border:1px solid #28313b;border-radius:5px;color:#667484;font-size:8px;font-weight:900;letter-spacing:-.3px}
-.nav button:hover{background:#10151b!important;color:#eaf0f5!important;border-color:#202a35!important}
-.nav button.active{background:#111b22!important;color:#f5fbff!important;border-color:#274351!important;box-shadow:inset 2px 0 0 var(--cyan)!important}
-.nav button.active i{color:var(--cyan);border-color:#2f6473;background:#0d1c23}
-.nav-badge{margin-left:auto;font-size:7px;color:var(--cyan);border:1px solid #24505d;border-radius:4px;padding:2px 4px;font-weight:900}
-.nav-bottom{margin-top:auto}
-.main{margin-left:252px!important;width:calc(100% - 252px)!important;max-width:none!important;padding:26px 34px 48px!important}
-.top{position:sticky;top:0;z-index:20;min-height:68px!important;margin:-26px -34px 26px!important;padding:17px 34px!important;background:rgba(7,9,13,.88)!important;border-bottom:1px solid #1a222b!important;backdrop-filter:blur(18px)}
-.top h1{font-size:25px!important;font-weight:800!important;letter-spacing:-.035em!important}.top p{font-size:12px!important;color:#697585!important}
-.actions .btn{border-radius:7px!important;padding:8px 11px!important;background:#10151b!important;border-color:#27313c!important;color:#c8d0d9!important;font-size:11px!important}
-.actions .btn.yellow{background:#e1bd53!important;color:#10130f!important;border-color:#e1bd53!important}
-.view{animation:fadeIn .18s ease}@keyframes fadeIn{from{opacity:.5;transform:translateY(2px)}to{opacity:1;transform:none}}
-.card{background:rgba(12,16,22,.96)!important;border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:0 8px 30px rgba(0,0,0,.16)!important;padding:18px!important}
-.card:hover{border-color:#26313c}
-.card h2{font-size:14px!important;font-weight:800!important}
-.muted{color:var(--muted)!important}
-.metric{font-size:25px!important;font-weight:800!important;letter-spacing:-.035em}
-.dashboard-hero{min-height:190px!important;padding:27px 30px!important;border-radius:12px!important;background:linear-gradient(110deg,#0d151b 0%,#0c1117 55%,#0b1016 100%)!important;border-color:#26313a!important}
-.dashboard-hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--cyan);opacity:.8}
-.dashboard-hero:after{width:320px!important;height:320px!important;right:-150px!important;top:-150px!important;border-color:#263640!important}
-.eyebrow{font-size:8px!important;color:#6f8994!important;letter-spacing:2px!important}.dashboard-hero h2{font-size:28px!important;font-weight:750!important}
-.dash-score{width:92px!important;height:92px!important;border-color:#29424d!important;background:#091116!important;box-shadow:none!important}.dash-score span{font-size:24px!important}
-.grid.g4{gap:10px}.grid.g2{gap:10px}.compact-kpi{min-height:96px!important}
-.quick-card{background:#0b1016!important}.quick-actions{grid-template-columns:repeat(6,1fr)!important;gap:7px!important}
-.quick-action{min-height:68px!important;border:1px solid #202a34!important;border-radius:8px!important;background:#0e141b!important;padding:11px!important;font-size:12px!important;text-align:left!important}
-.quick-action:hover{transform:translateY(-1px)!important;border-color:#34505d!important;box-shadow:none!important}
-.chart{height:235px!important;background:#090d12!important;border-color:#1b252e!important}
-.legend{font-size:10px!important;color:#758293!important}
-.field input,.field select,.field textarea,.filters select,.filters input{background:#090d12!important;border-color:#232e39!important;border-radius:7px!important;padding:9px!important}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:#35606d!important;box-shadow:0 0 0 2px rgba(53,215,255,.06)!important}
-.table th,.table td{border-bottom-color:#1b232c!important}.table th{font-size:9px!important;color:#687585!important}
-.btn{border-radius:7px!important}.btn:hover{box-shadow:none!important;filter:brightness(1.1)!important}
-.notice{background:#0d141b!important;border-color:#25323d!important}.empty{background:#0b1016!important;border-color:#28333e!important}
-.progress{background:#090d12!important;border-color:#202a34!important}.progress i{background:var(--cyan)!important}
-.credit-card{background:linear-gradient(135deg,#111820,#0b1016)!important;border-color:#28343f!important}
-.toast{background:#10171e!important;border-color:#31515d!important}
-@media(max-width:1100px){.quick-actions{grid-template-columns:repeat(3,1fr)!important}}
-@media(max-width:950px){.side{width:220px!important}.main{margin-left:220px!important;width:calc(100% - 220px)!important;padding:22px!important}.top{margin:-22px -22px 22px!important;padding:15px 22px!important}}
-@media(max-width:650px){.side{position:relative!important;width:100%!important;padding:13px!important}.nav{display:none!important}.main{margin:0!important;width:100%!important;padding:14px!important}.top{position:relative!important;margin:-14px -14px 18px!important;padding:13px 14px!important}.quick-actions{grid-template-columns:repeat(2,1fr)!important}}
+*{box-sizing:border-box}
+html,body{background:#070a0d!important;color:var(--text)!important}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;letter-spacing:-.01em}
+body:before{display:none!important}
+.app{min-height:100vh;background:radial-gradient(circle at 75% -10%,rgba(185,243,107,.055),transparent 28%),#070a0d}
+.side{width:236px!important;padding:24px 14px 18px!important;background:#090c10!important;border-right:1px solid #1b2229!important;box-shadow:none!important}
+.brand{padding:5px 12px 23px!important;margin:0 0 20px!important;border:0!important;font-size:22px!important;letter-spacing:-.045em}
+.brand span{color:var(--accent)!important}.brand small{display:block!important;margin-top:7px!important;color:#56616d!important;font-size:7px!important;letter-spacing:2.4px!important}
+.nav{gap:18px!important}.nav-group{gap:2px!important}.nav-group>small{padding:0 11px 6px!important;color:#4e5964!important;font-size:7px!important;letter-spacing:1.8px!important}
+.nav button{height:39px!important;min-height:39px!important;border:1px solid transparent!important;border-radius:7px!important;background:transparent!important;color:#78838e!important;padding:8px 10px!important;font-size:11px!important;font-weight:700!important}
+.nav button i{width:21px!important;height:21px!important;background:#0d1217!important;border:1px solid #242d35!important;border-radius:5px!important;color:#65717c!important;font-size:8px!important}
+.nav button:hover{background:#10161b!important;color:#e9edef!important;border-color:#1c252d!important}
+.nav button.active{background:#141b20!important;border-color:#2b363f!important;color:#f6f8f8!important;box-shadow:inset 2px 0 0 var(--accent)!important}
+.nav button.active i{background:#182218!important;border-color:#455a3c!important;color:var(--accent)!important}
+.nav-badge{color:var(--accent)!important;border-color:#3b4b32!important;background:#141b12!important}
+.main{margin-left:236px!important;width:calc(100% - 236px)!important;padding:0 42px 55px!important;max-width:none!important}
+.top{height:76px!important;min-height:76px!important;margin:0 -42px 30px!important;padding:0 42px!important;background:rgba(7,10,13,.92)!important;border-bottom:1px solid #1a2128!important;backdrop-filter:blur(16px)!important}
+.top h1{font-size:18px!important;font-weight:800!important;letter-spacing:-.035em!important}.top p{font-size:10px!important;color:#66717c!important;margin-top:2px!important}
+.actions .btn{height:34px!important;border-radius:6px!important;padding:7px 10px!important;font-size:10px!important;background:#11171c!important;border-color:#273139!important}.actions .btn.yellow{background:var(--accent)!important;color:#10150c!important;border-color:var(--accent)!important}
+.card,.panel{background:#0d1217!important;border:1px solid var(--line)!important;border-radius:9px!important;box-shadow:none!important}
+.card:hover,.panel:hover{border-color:#29333c}
+.view{animation:pageIn .16s ease}@keyframes pageIn{from{opacity:.6;transform:translateY(3px)}to{opacity:1;transform:none}}
+.finance-welcome{display:flex;justify-content:space-between;align-items:flex-end;padding:7px 2px 22px}
+.overline{font-size:7px!important;line-height:1;color:#66737e!important;font-weight:850!important;letter-spacing:1.8px!important}
+.finance-welcome h2{font-size:29px!important;line-height:1.05!important;letter-spacing:-.055em!important;margin:9px 0 7px!important;font-weight:800!important}
+.finance-welcome p{margin:0!important;color:#697580!important;font-size:11px!important;max-width:610px}
+.month-control{display:flex;align-items:center;gap:4px}.month-control input{width:128px!important;height:32px!important;background:#0e1419!important;border:1px solid #252f37!important;color:#dce2e5!important;border-radius:6px!important;padding:7px!important;font-size:10px!important}
+.icon-btn,.text-btn{height:32px;border:1px solid #252f37;background:#0e1419;color:#89959f;border-radius:6px;padding:0 10px;font-weight:800;font-size:11px;cursor:pointer}.icon-btn{width:32px;padding:0;font-size:18px}.text-btn{background:transparent;border-color:transparent;color:#8caa79}.text-btn:hover{color:var(--accent)}
+.balance-panel{position:relative;display:grid;grid-template-columns:1.35fr .55fr .9fr;min-height:174px;background:linear-gradient(135deg,#151d19,#0e1517 58%,#0d1217);border:1px solid #29362d;border-radius:11px;overflow:hidden;margin-bottom:10px}
+.balance-panel:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(185,243,107,.1),transparent 34%);pointer-events:none}
+.balance-main{padding:29px 30px;position:relative}.balance-main .label{font-size:8px;letter-spacing:1.5px;color:#748179;font-weight:850}.balance-main strong{display:block;font-size:38px;letter-spacing:-.06em;line-height:1.05;margin:13px 0 8px;color:#f6f8f7}.balance-main small{font-size:9px;color:#738079}
+.health-mini{align-self:center;border-left:1px solid #29352d;padding:0 25px}.health-mini span{display:block;font-size:7px;letter-spacing:1.4px;color:#68766c;font-weight:850}.health-mini strong{display:block;font-size:31px;letter-spacing:-.05em;color:var(--accent);margin:8px 0 2px}.health-mini small{font-size:9px;color:#7c8980}
+.balance-side{display:grid;align-content:center;border-left:1px solid #29352d;padding:0 27px;gap:17px}.balance-side div{display:flex;justify-content:space-between;align-items:center;gap:15px}.balance-side span{font-size:9px;color:#718078}.balance-side b{font-size:12px;color:#dce5df}
+.metric-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:25px}
+.metric-card{background:#0d1217;border:1px solid var(--line);border-radius:8px;padding:17px 18px;min-height:91px}.metric-card>span{display:block;font-size:7px;color:#68747f;letter-spacing:1.3px;font-weight:850}.metric-card strong{display:block;font-size:20px;letter-spacing:-.035em;margin:10px 0 4px}.metric-card small{font-size:9px;color:#626d78}
+.positive{color:#b6ef82!important}.negative{color:#ff7786!important}.warning{color:#f1cc70!important}.metric-date{color:#dbe3e6!important}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin:0 1px 9px}.section-heading h3{font-size:15px;margin:7px 0 0;letter-spacing:-.025em}
+.action-row{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:24px}
+.action-row button{display:grid;grid-template-columns:28px 1fr;grid-template-rows:1fr 1fr;text-align:left;align-items:center;column-gap:9px;padding:11px 12px;height:67px;background:#0d1217;border:1px solid #202932;border-radius:8px;color:#dfe5e8;cursor:pointer}.action-row button:hover{background:#11181d;border-color:#33403a;transform:translateY(-1px)}.action-symbol{grid-row:1/3;display:grid;place-items:center;width:28px;height:28px;border-radius:7px;background:#151d19;border:1px solid #2a372d;color:var(--accent);font-size:16px}.action-row button span:nth-child(2){font-size:10px;font-weight:800;align-self:end}.action-row small{font-size:8px;color:#66727d;align-self:start}
+.dashboard-grid{display:grid;grid-template-columns:1.45fr .85fr;gap:9px;margin-bottom:9px}.dashboard-grid.lower{grid-template-columns:1fr 1fr}.bottom-grid{grid-template-columns:1.35fr .65fr}
+.panel{padding:17px!important;min-height:280px}.panel-head{display:flex;justify-content:space-between;align-items:start;margin-bottom:12px}.panel-head h3{font-size:13px;margin:7px 0 0;letter-spacing:-.025em}.panel-note{font-size:8px;color:#606b75}.chart{height:225px!important;background:transparent!important;border:0!important}.compact-chart{height:185px!important}
+.insight-panel{background:linear-gradient(145deg,#111916,#0d1217)!important;border-color:#2b382e!important;display:flex;flex-direction:column;justify-content:center}.insight-panel h3{font-size:17px;margin:10px 0 8px;letter-spacing:-.03em}.insight-panel p{font-size:10px;line-height:1.65;color:#78847d;max-width:350px;margin:0 0 20px}.outline-btn{align-self:flex-start;background:transparent;border:1px solid #394938;color:#b5d991;border-radius:6px;padding:8px 11px;font-size:9px;font-weight:800;cursor:pointer}
+#dashUpcoming{margin-top:4px}.upcoming-item{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid #1b2329}.upcoming-item:last-child{border-bottom:0}.upcoming-item .u-left{display:flex;align-items:center;gap:10px}.u-dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}.u-title{font-size:10px;font-weight:750}.u-date{font-size:8px;color:#69757f;margin-top:3px}.u-value{font-size:10px;font-weight:800;color:#dfe5e7}
+.card h2{font-size:14px!important}.muted{color:var(--muted)!important}.field input,.field select,.field textarea,.filters select,.filters input{background:#0a0f13!important;border:1px solid #242e36!important;color:#dfe5e8!important;border-radius:6px!important}.field input:focus,.field select:focus,.field textarea:focus{border-color:#657b52!important;box-shadow:0 0 0 2px rgba(185,243,107,.05)!important}.btn{border-radius:6px!important}.btn.primary,.btn.yellow{background:var(--accent)!important;color:#10150c!important;border-color:var(--accent)!important}.btn.ghost{background:#10161b!important;border-color:#28323a!important;color:#c4ccd1!important}.table th{color:#65717b!important;font-size:8px!important}.table td{font-size:10px!important;border-bottom-color:#1b2329!important}.notice{background:#10171a!important;border-color:#2a3730!important}.empty{background:#0c1116!important;border-color:#222c34!important}.progress{background:#090d11!important;border-color:#202931!important}.progress i{background:var(--accent)!important}
+@media(max-width:1050px){.side{width:215px!important}.main{margin-left:215px!important;width:calc(100% - 215px)!important;padding:0 24px 45px!important}.top{margin:0 -24px 25px!important;padding:0 24px!important}.action-row{grid-template-columns:repeat(3,1fr)}.dashboard-grid{grid-template-columns:1fr}.balance-panel{grid-template-columns:1fr .65fr}.balance-side{display:none}}
+@media(max-width:720px){.side{position:relative!important;width:100%!important;height:auto!important;padding:13px!important}.nav{display:none!important}.main{margin:0!important;width:100%!important;padding:0 14px 30px!important}.top{margin:0 -14px 18px!important;padding:0 14px!important}.finance-welcome{display:block}.month-control{margin-top:14px}.metric-strip{grid-template-columns:1fr 1fr}.action-row{grid-template-columns:1fr 1fr}.balance-panel{display:block}.health-mini{border-left:0;border-top:1px solid #29352d;padding:15px 20px}.balance-main{padding:24px 20px}.dashboard-grid,.dashboard-grid.lower,.bottom-grid{grid-template-columns:1fr}.panel{min-height:230px}}
 </style>
 </head>
 <body>
@@ -147,52 +143,89 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;background:lin
 <header class="top"><div><h1 id="title">Dashboard</h1><p id="subtitle">Controle seu dinheiro com clareza.</p></div><div class="actions"><button class="btn yellow" id="saveBtn">💾 Salvar</button><button class="btn ghost" id="exportBtn">⬇ Backup</button><button class="btn ghost" id="importBtn">⬆ Restaurar</button><input id="fileInput" type="file" accept=".json" class="hidden"></div></header>
 
 <section id="dashboard" class="view active">
-<div class="dashboard-hero card">
-  <div>
-    <div class="eyebrow">JUCA FINANCE · INTELLIGENCE</div>
-    <h2 id="dashGreeting">Seu dinheiro, sob controle.</h2>
-    <p class="muted" id="dashHealthText">Uma visão clara do seu mês, compromissos e capacidade de gasto.</p>
+  <div class="finance-welcome">
+    <div>
+      <span class="overline">VISÃO GERAL · <span id="dashMonthLabel">MÊS ATUAL</span></span>
+      <h2 id="dashGreeting">Seu dinheiro, sob controle.</h2>
+      <p id="dashHealthText">Acompanhe seu patrimônio, fluxo de caixa e próximos compromissos em um só lugar.</p>
+    </div>
+    <div class="month-control">
+      <button class="icon-btn" id="dashPrevMonth" aria-label="Mês anterior">‹</button>
+      <input id="dashMonth" type="month">
+      <button class="icon-btn" id="dashNextMonth" aria-label="Próximo mês">›</button>
+      <button class="text-btn" id="dashToday">Hoje</button>
+    </div>
   </div>
-  <div class="dash-score"><span id="dashScore">—</span><small>SAÚDE</small></div>
-</div>
-<div class="card" style="margin:16px 0">
-  <div class="section">
-    <div><h2>Visão da competência</h2><span class="muted">Atualize o mês para consultar histórico ou projeções.</span></div>
-    <div class="actions"><button class="btn ghost" id="dashPrevMonth">←</button><input id="dashMonth" type="month" style="min-width:150px"><button class="btn ghost" id="dashNextMonth">→</button><button class="btn ghost" id="dashToday">Mês atual</button></div>
+
+  <div class="balance-panel">
+    <div class="balance-main">
+      <span class="label">SALDO <span id="dashBalanceLabel">ATUAL</span></span>
+      <strong id="dashBalance">R$ 0,00</strong>
+      <small id="dashBalanceSub">Saldo disponível nas suas contas</small>
+    </div>
+    <div class="health-mini">
+      <span>SAÚDE FINANCEIRA</span>
+      <strong id="dashScore">—</strong>
+      <small id="dashHealthShort">Analisando</small>
+    </div>
+    <div class="balance-side">
+      <div><span>Disponível projetado</span><b id="dashAvailable">R$ 0,00</b></div>
+      <div><span>Taxa de poupança</span><b id="dashSavingRate">0%</b></div>
+    </div>
   </div>
-</div>
-<div class="grid g4">
-<div class="card"><span class="muted" id="dashBalanceLabel">Saldo atual</span><div class="metric neutral" id="dashBalance">R$ 0,00</div><small class="kpi-caption" id="dashBalanceSub">—</small></div>
-<div class="card"><span class="muted" id="dashIncomeLabel">Receitas do mês</span><div class="metric positive" id="dashIncome">R$ 0,00</div><small class="kpi-caption" id="dashIncomeSub">—</small></div>
-<div class="card"><span class="muted" id="dashExpenseLabel">Despesas do mês</span><div class="metric negative" id="dashExpense">R$ 0,00</div><small class="kpi-caption" id="dashExpenseSub">—</small></div>
-<div class="card"><span class="muted" id="dashBillsLabel">Faturas em aberto</span><div class="metric warning" id="dashBills">R$ 0,00</div><small class="kpi-caption" id="dashBillsSub">—</small></div>
-</div>
-<div class="grid g4" style="margin-top:16px">
-<div class="card compact-kpi"><span class="muted">Disponível até o fim do mês</span><div class="metric neutral" id="dashAvailable">R$ 0,00</div></div>
-<div class="card compact-kpi"><span class="muted">Taxa de poupança</span><div class="metric positive" id="dashSavingRate">0%</div></div>
-<div class="card compact-kpi"><span class="muted">Contas em aberto</span><div class="metric warning" id="dashOpenBills">0</div></div>
-<div class="card compact-kpi"><span class="muted">Próximo vencimento</span><div class="metric" style="font-size:18px" id="dashNextDue">Nenhum</div></div>
-</div>
-<div class="card quick-card" style="margin-top:16px">
-  <div class="section"><div><h2>Ações rápidas</h2><span class="muted">Cadastre o que precisa sem navegar pelo menu.</span></div></div>
-  <div class="quick-actions">
-    <button class="quick-action" onclick="show('lancamentos');$('txType').value='expense';$('txType').dispatchEvent(new Event('change'));$('txDesc').focus()"><b>−</b><span>Nova despesa</span></button>
-    <button class="quick-action" onclick="show('lancamentos');$('txType').value='income';$('txType').dispatchEvent(new Event('change'));$('txDesc').focus()"><b>+</b><span>Nova receita</span></button>
-    <button class="quick-action" onclick="show('contas');$('billDesc').focus()"><b>□</b><span>Nova conta</span></button>
-    <button class="quick-action" onclick="show('cartoes');$('cardName').focus()"><b>▤</b><span>Novo cartão</span></button>
-    <button class="quick-action" onclick="show('metas');$('addGoalBtn').click()"><b>◎</b><span>Nova meta</span></button>
-    <button class="quick-action" onclick="show('investimentos');$('addInvBtn').click()"><b>↗</b><span>Investimento</span></button>
+
+  <div class="metric-strip">
+    <div class="metric-card"><span>RECEITAS</span><strong class="positive" id="dashIncome">R$ 0,00</strong><small id="dashIncomeSub">No período</small></div>
+    <div class="metric-card"><span>DESPESAS</span><strong class="negative" id="dashExpense">R$ 0,00</strong><small id="dashExpenseSub">No período</small></div>
+    <div class="metric-card"><span>COMPROMISSOS</span><strong class="warning" id="dashBills">R$ 0,00</strong><small id="dashBillsSub">Em aberto</small></div>
+    <div class="metric-card"><span>PRÓXIMO VENCIMENTO</span><strong class="metric-date" id="dashNextDue">Nenhum</strong><small><span id="dashOpenBills">0</span> contas em aberto</small></div>
   </div>
-</div>
-<div class="grid g2" style="margin-top:16px">
-<div class="card"><div class="section"><h2>Fluxo financeiro</h2><span class="muted">últimos 6 meses</span></div><div class="legend"><span style="color:#00f5a0"><i style="background:#00f5a0"></i>Receitas</span><span style="color:#ff4d6d"><i style="background:#ff4d6d"></i>Despesas</span><span style="color:#2878ff"><i style="background:#2878ff"></i>Saldo</span></div><div id="cashChart" class="chart"></div></div>
-<div class="card"><div class="section"><h2>Despesas por categoria</h2><span class="muted">competência selecionada</span></div><div id="categoryChart" class="chart"></div></div>
-</div>
-<div class="grid g2" style="margin-top:16px">
-<div class="card"><div class="section"><h2>Gastos por cartão</h2><span class="muted">faturas da competência</span></div><div id="cardChart" class="chart"></div></div>
-<div class="card"><div class="section"><h2>Fixas x Variáveis</h2></div><div class="legend"><span style="color:#a855f7"><i style="background:#a855f7"></i>Fixas</span><span style="color:#ffe45b"><i style="background:#ffe45b"></i>Variáveis</span></div><div id="typeChart" class="chart"></div></div>
-</div>
-<div class="card" style="margin-top:16px"><div class="section"><h2>Próximos compromissos</h2><span class="muted">contas ainda não pagas</span></div><div id="dashUpcoming"></div></div>
+
+  <div class="section-heading">
+    <div><span class="overline">ATUALIZAÇÃO RÁPIDA</span><h3>O que você quer fazer?</h3></div>
+  </div>
+  <div class="action-row">
+    <button onclick="show('lancamentos');$('txType').value='expense';$('txType').dispatchEvent(new Event('change'));$('txDesc').focus()"><span class="action-symbol">−</span><span>Nova despesa</span><small>Registrar saída</small></button>
+    <button onclick="show('lancamentos');$('txType').value='income';$('txType').dispatchEvent(new Event('change'));$('txDesc').focus()"><span class="action-symbol">+</span><span>Nova receita</span><small>Registrar entrada</small></button>
+    <button onclick="show('contas');$('billDesc').focus()"><span class="action-symbol">□</span><span>Nova conta</span><small>Adicionar compromisso</small></button>
+    <button onclick="show('cartoes');$('cardName').focus()"><span class="action-symbol">▤</span><span>Novo cartão</span><small>Cadastrar cartão</small></button>
+    <button onclick="show('metas');$('addGoalBtn').click()"><span class="action-symbol">◎</span><span>Nova meta</span><small>Criar objetivo</small></button>
+  </div>
+
+  <div class="dashboard-grid">
+    <div class="panel chart-panel large">
+      <div class="panel-head"><div><span class="overline">FLUXO DE CAIXA</span><h3>Entradas x saídas</h3></div><span class="panel-note">6 meses</span></div>
+      <div id="cashChart" class="chart"></div>
+    </div>
+    <div class="panel chart-panel">
+      <div class="panel-head"><div><span class="overline">GASTOS</span><h3>Por categoria</h3></div><span class="panel-note">mês</span></div>
+      <div id="categoryChart" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="dashboard-grid lower">
+    <div class="panel">
+      <div class="panel-head"><div><span class="overline">CARTÕES</span><h3>Utilização</h3></div><button class="text-btn" onclick="show('cartoes')">Ver cartões →</button></div>
+      <div id="cardChart" class="chart compact-chart"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><div><span class="overline">DESPESAS</span><h3>Fixas x variáveis</h3></div></div>
+      <div id="typeChart" class="chart compact-chart"></div>
+    </div>
+  </div>
+
+  <div class="dashboard-grid bottom-grid">
+    <div class="panel">
+      <div class="panel-head"><div><span class="overline">AGENDA FINANCEIRA</span><h3>Próximos compromissos</h3></div><button class="text-btn" onclick="show('contas')">Ver todos →</button></div>
+      <div id="dashUpcoming"></div>
+    </div>
+    <div class="panel insight-panel">
+      <span class="overline">LEITURA DO JUCA</span>
+      <h3 id="dashInsightTitle">Seu panorama financeiro</h3>
+      <p id="dashInsightText">Assim que você registrar movimentações, o Juca mostrará onde está seu dinheiro e quais decisões merecem atenção.</p>
+      <button class="outline-btn" onclick="show('juca-ai')">Abrir Juca AI →</button>
+    </div>
+  </div>
 </section>
 
 <section id="lancamentos" class="view">
