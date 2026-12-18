@@ -928,7 +928,8 @@ function printFinancialReport(){
       <tbody>${htmlRows||'<tr><td colspan="5">Nenhum registro.</td></tr>'}</tbody>
     </table>
     <div class="footer">Relatório gerado pelo CARLOS FINANCE.</div>
-  <script src="installment-edit-fix.js"></script>
+  <script src="installment-edit-fix.js">window.addEventListener("error",e=>{console.error("JUCA FINANCE:",e.error||e.message)});window.addEventListener("unhandledrejection",e=>{console.error("JUCA FINANCE:",e.reason)});
+</script>
 </body></html>`);
   win.document.close();
   win.focus();
@@ -1018,8 +1019,10 @@ function renderDashboard(){
   const k=dashSelectedMonth();
   const m=dashMonthInfo(k);
   const current=k===currentMonth();
-  const openBills=(db.bills||[]).filter(b=>b.paid!==true);
-  const openTotal=openBills.reduce((a,b)=>a+Number(b.amount||0),0);
+  const openBills=(db.bills||[])
+    .filter(b=>b.paid!==true && monthKey(b.due)===k)
+    .slice().sort((a,b)=>String(a.due||"").localeCompare(String(b.due||"")));
+  const openTotal=openBills.reduce((a,b)=>a+Number(b.manualAmount!==undefined?b.manualAmount:b.amount||0),0);
   const operational=Math.max(0,Number(m.income||0)-Number(m.plannedExpenses||0));
   const savingRate=m.income>0?((m.income-Math.max(0,m.plannedExpenses))/m.income*100):0;
   const available=Math.max(0,Number(m.projectedBalance||0)-Number(m.cardOpen||0));
